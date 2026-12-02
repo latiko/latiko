@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/latikomulugeta/"><img src="https://img.shields.io/badge/LinkedIn-latikomulugeta-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:latiko.mulugeta.aga@student.ie.edu"><img src="https://img.shields.io/badge/Email-latiko.mulugeta.aga%40student.ie.edu-555555?logo=gmail&logoColor=white" alt="Email"/></a>
+ 
   <img src="https://img.shields.io/badge/Location-Madrid%2C%20Spain-1F3A5F" alt="Madrid, Spain"/>
   <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20Roles-2E7D32" alt="Open to internships and junior roles"/>
 </p>
