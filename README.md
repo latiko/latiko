@@ -1,5 +1,5 @@
 <h1 align="center">Latiko Mulugeta Aga</h1>
-<p align="center"><b>Network & Cybersecurity Engineer</b> · SD-WAN · Security Device Configuration · Data-Center Deployment<br/>Madrid, Spain · Master's candidate at IE University (July 2027)</p>
+<p align="center"><b>Network & Cybersecurity Engineer</b> <br/>Madrid, Spain · Master's candidate at IE University (July 2027)</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/latikomulugeta/"><img src="https://img.shields.io/badge/LinkedIn-latikomulugeta-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
