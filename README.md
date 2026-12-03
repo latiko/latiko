@@ -118,7 +118,7 @@ I'm documenting what I learn in cybersecurity, networking and AI. Notes will be 
 
 ## 📫 Get in touch
 
-- 📧 [latiko.mulugeta.aga@student.ie.edu](mailto:latiko.mulugeta.aga@student.ie.edu)
+
 - 💼 [linkedin.com/in/latikomulugeta](https://www.linkedin.com/in/latikomulugeta/)
 - 🐙 [github.com/latiko](https://github.com/latiko)
 - 📄 CV: _add a link to your PDF CV here_
