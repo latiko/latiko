@@ -16,7 +16,6 @@ I'm a network and cybersecurity engineer with hands-on experience in enterprise 
 
 I'm now completing a **Master in Computer Science and Business Technology at IE University** (Kistefos Young Talented Leaders Scholarship for Africa), building advanced skills in cybersecurity and digital infrastructure to deliver secure, scalable technology solutions.
 
-**I'm looking for:** internships, junior and graduate roles in network security, security engineering and SOC operations, in Madrid or elsewhere in Europe.
 
 ---
 
